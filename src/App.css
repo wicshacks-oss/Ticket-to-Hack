@@ -147,7 +147,7 @@ section, #about-us, #schedule, #faq, #register {
 .register-ticket-link {
   position: absolute;
   z-index: 10;
-  top: 95%;  /* Adjust this up or down to center it on the house doors */
+  top: 93%;  /* Adjust this up or down to center it on the house doors */
   left: 50.5%;
   transform: translate(-50%, -50%);
   transition: transform 0.2s ease;
@@ -170,7 +170,7 @@ section, #about-us, #schedule, #faq, #register {
 }
 
 .register-ticket-image {
-  width: 40%; /* Change this to resize the ticket itself */
+  width: 38%; /* Change this to resize the ticket itself */
   height: auto;
   display: block; 
   object-fit: contain;

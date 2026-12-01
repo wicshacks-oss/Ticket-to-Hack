@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import ticketBg from './assets/ticket-tab.png'; 
 import landingBg from './assets/landing-page.png'; 
 import scrollBg from './assets/scrolling-page.png';
@@ -15,6 +15,11 @@ import landingDesktop from './assets/landing-desktop.png';
 
 
 function App() {
+
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const closeMenu = () => setMenuOpen(false);
+  
   return (
     <div className="app-container">
       {/* 1. STICKY HEADER & TABS */}
