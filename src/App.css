@@ -31,33 +31,76 @@
 }
 
 
-/* --- Sticky Header & Tickets --- */
+/* --- Sticky Header --- */
+
 .sticky-header {
   position: sticky;
   top: 0;
   width: 100%;
   background-color: #7a1f45;
   z-index: 100;
-  padding: 15px 30px; 
+  padding: 12px 30px;
   box-sizing: border-box;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 20px;
 }
 
-.header-title { 
-  color: #ffffff; 
-  font-family: var(--heading); 
-  font-size: 24px; 
-  margin: 0; 
-  letter-spacing: 1px; 
+/* Logo and Title stay together */
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-shrink: 0;
 }
 
-.nav-tickets { 
-  display: flex; 
-  gap: 5px; 
-  align-items: center; 
+/* MLH Badge */
+.mlh-logo-link {
+  display: block;
+  position: relative;
+  z-index: 101;
+
+  width: 110px;
+  height: 120px;
+
+  /* Makes badge hang below header */
+  margin-bottom: -45px;
+
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.mlh-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.mlh-logo-link:hover {
+  transform: translateY(4px);
+}
+
+/* Website Title */
+.header-title {
+  color: #ffffff;
+  font-family: var(--heading);
+  font-size: 24px;
+  margin: 0;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+/* Navigation */
+.nav-tickets {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
 }
 
 .ticket-link {

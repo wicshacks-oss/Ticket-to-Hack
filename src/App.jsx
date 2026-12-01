@@ -4,6 +4,7 @@ import landingBg from './assets/landing-page.png';
 import scrollBg from './assets/scrolling-page.png';
 import registerArrow from './assets/register-arrow.gif'; 
 import registerTicket from './assets/register-ticket.png';
+import mlhLogo from './assets/mlh-badge.svg';
 import Countdown from './components/Countdown';
 import Schedule from './components/Schedule';
 import AboutUs from './components/AboutUs';
@@ -15,25 +16,64 @@ import './App.css';
 function App() {
   return (
     <div className="app-container">
-      {/* 1. STICKY HEADER & TABS */}
-      <header className="sticky-header">
-        <span className="header-title">Ticket to Hack</span>
-        
-        <nav className="nav-tickets">
-          <a href="#about-us" className="ticket-link" style={{ backgroundImage: `url(${ticketBg})` }}>About Us</a>
-          <a href="#faq" className="ticket-link" style={{ backgroundImage: `url(${ticketBg})` }}>FAQ</a>
-          <a href="#schedule" className="ticket-link" style={{ backgroundImage: `url(${ticketBg})` }}>Schedule</a>
-          <a 
-            href="https://github.com/MLH/mlh-policies/blob/main/code-of-conduct.md" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="ticket-link" 
-            style={{ backgroundImage: `url(${ticketBg})`, fontSize: '12px', textAlign: 'center', lineHeight: '1.2' }}
-          >
-            MLH Code <br/> of Conduct
-          </a>
-        </nav>
-      </header>
+        {/* 1. STICKY HEADER & TABS */}
+        <header className="sticky-header">
+
+            {/* MLH Badge + Website Title */}
+            <div className="header-brand">
+
+                <a
+                    href="https://www.mlh.com/brand-guidelines/#trust-badge"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mlh-logo-link"
+                >
+                    <img
+                        src={mlhLogo}
+                        alt="Major League Hacking"
+                        className="mlh-logo"
+                    />
+                </a>
+
+                <span className="header-title">Ticket to Hack</span>
+
+            </div>
+
+            {/* Navigation */}
+            <nav className="nav-tickets">
+
+                <a href="#about-us" className="ticket-link"
+                   style={{ backgroundImage: `url(${ticketBg})` }}>
+                    About Us
+                </a>
+
+                <a href="#faq" className="ticket-link"
+                   style={{ backgroundImage: `url(${ticketBg})` }}>
+                    FAQ
+                </a>
+
+                <a href="#schedule" className="ticket-link"
+                   style={{ backgroundImage: `url(${ticketBg})` }}>
+                    Schedule
+                </a>
+
+                <a
+                    href="https://github.com/MLH/mlh-policies/blob/main/code-of-conduct.md"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="ticket-link"
+                    style={{
+                        backgroundImage: `url(${ticketBg})`,
+                        fontSize: '12px',
+                        textAlign: 'center',
+                        lineHeight: '1.2'
+                    }}
+                >
+                    MLH Code <br/> of Conduct
+                </a>
+
+            </nav>
+        </header>
       
       {/* 2. NEW LANDING DESIGN */}
       <section className="landing-image-container">
