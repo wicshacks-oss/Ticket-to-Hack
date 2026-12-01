@@ -14,10 +14,10 @@ import './App.css';
 
 function App() {
   return (
-    <div className="app-container">
+    <div className="app-container" id="top">
       {/* 1. STICKY HEADER & TABS */}
       <header className="sticky-header">
-        <span className="header-title">Ticket to Hack</span>
+        <a href="#top" className="header-title">Ticket to Hack</a>
         
         <nav className="nav-tickets">
           <a href="#about-us" className="ticket-link" style={{ backgroundImage: `url(${ticketBg})` }}>About Us</a>

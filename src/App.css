@@ -46,12 +46,24 @@
   justify-content: space-between;
 }
 
-.header-title { 
-  color: #ffffff; 
-  font-family: var(--heading); 
-  font-size: 24px; 
-  margin: 0; 
-  letter-spacing: 1px; 
+/* Clickable Ticket to Hack header */
+.header-title {
+  color: #ffffff;
+  font-family: var(--heading);
+  font-size: 24px;
+  margin: 0;
+  letter-spacing: 1px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.header-title:hover {
+  color: #fdebd8;
+}
+
+.header-title:focus-visible {
+  outline: 2px solid #fdebd8;
+  outline-offset: 5px;
 }
 
 .nav-tickets { 
