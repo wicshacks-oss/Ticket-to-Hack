@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import ticketBg from './assets/ticket-tab.png'; 
 import landingBg from './assets/landing-page.png'; 
 import scrollBg from './assets/scrolling-page.png';
@@ -12,8 +12,15 @@ import FAQ from './components/FAQ';
 import Footer from './components/Footer.jsx';
 import './App.css';
 
+import landingDesktop from './assets/landing-desktop.png';
+
 
 function App() {
+
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const closeMenu = () => setMenuOpen(false);
+  
   return (
     <div className="app-container">
         {/* 1. STICKY HEADER & TABS */}
@@ -78,7 +85,7 @@ function App() {
       {/* 2. NEW LANDING DESIGN */}
       <section className="landing-image-container">
       <div className="landing-wrapper">
-        <img src={landingBg} alt="Ticket to Hack 2026" className="landing-full-image" />
+        <img src={landingDesktop} alt="Ticket to Hack 2026" className="landing-full-image" />
 
         {/* THE ANIMATED ARROW */}
         <img src={registerArrow} alt="Point to register" className="register-arrow" />
