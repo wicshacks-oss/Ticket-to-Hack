@@ -191,8 +191,7 @@ section, #about-us, #schedule, #faq, #register {
 .landing-image-container {
   flex: 1;
   width: 100%;
-  height: calc(100vh - 80px);
-  
+  height: calc(100vh - 110px);  
   min-height: 600px; 
   
   display: flex;
@@ -213,8 +212,9 @@ section, #about-us, #schedule, #faq, #register {
   width: 100%;
   height: auto;
   display: block; /* Removes invisible spacing at the bottom of the image */
-  }
-
+  object-fit: cover;
+  object-position: center bottom;
+}
 
 @media (max-width: 900px) {
   /* --- Header Fixes --- */
